@@ -1,0 +1,49 @@
+{
+  "transactions": [
+    {
+      "hash": "0xef21ef7a800a87c97107a21655cc9879c8c964f76166d647fe5a42ec3de384eb",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+      "function": "flip(bool)",
+      "arguments": [
+        "true"
+      ],
+      "transaction": {
+        "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+        "to": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+        "gas": "0xb757",
+        "value": "0x0",
+        "input": "0x1d263f670000000000000000000000000000000000000000000000000000000000000001",
+        "nonce": "0x81",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "status": "0x1",
+      "cumulativeGasUsed": "0xf172e8",
+      "logs": [],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "type": "0x2",
+      "transactionHash": "0xef21ef7a800a87c97107a21655cc9879c8c964f76166d647fe5a42ec3de384eb",
+      "transactionIndex": "0x78",
+      "blockHash": "0xfb1e95c945b9969bb3ee2dff5da8e60ab9e03ff66a250e7328c1df7d24ad860f",
+      "blockNumber": "0x87dab6",
+      "gasUsed": "0x71b2",
+      "effectiveGasPrice": "0x174034",
+      "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+      "to": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1754219269,
+  "chain": 11155111,
+  "commit": null
+}

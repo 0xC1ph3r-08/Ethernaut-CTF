@@ -1,0 +1,49 @@
+{
+  "transactions": [
+    {
+      "hash": "0xfd87aac24a5a55f01a98af34541b6e15d22362a25f4b9663f2462df434077f00",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+      "function": "flip(bool)",
+      "arguments": [
+        "false"
+      ],
+      "transaction": {
+        "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+        "to": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+        "gas": "0x11398",
+        "value": "0x0",
+        "input": "0x1d263f670000000000000000000000000000000000000000000000000000000000000000",
+        "nonce": "0x72",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "status": "0x1",
+      "cumulativeGasUsed": "0x129e3f6",
+      "logs": [],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "type": "0x2",
+      "transactionHash": "0xfd87aac24a5a55f01a98af34541b6e15d22362a25f4b9663f2462df434077f00",
+      "transactionIndex": "0x70",
+      "blockHash": "0x9b41fff36aec75769dacac02b080dd98b36b64e2a6a15c8c0504a1d18d567ba0",
+      "blockNumber": "0x87da49",
+      "gasUsed": "0x796c",
+      "effectiveGasPrice": "0x1732da",
+      "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+      "to": "0x7aee2d14bf8c5892e83a4181e857b75e8292aba7",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1754217959,
+  "chain": 11155111,
+  "commit": null
+}

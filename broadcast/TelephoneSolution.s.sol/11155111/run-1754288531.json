@@ -1,0 +1,49 @@
+{
+  "transactions": [
+    {
+      "hash": "0xd38d138ef0f0a062976c560f05a526d8727bd5e1835f10ad3924b74970e0c429",
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0x0a75a78330f44276df198d1af2ebb2b6b2f38a8a",
+      "function": "changeOwner(address)",
+      "arguments": [
+        "0x403873042ca2736be172c863Ab64965bAC833EBf"
+      ],
+      "transaction": {
+        "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+        "to": "0x0a75a78330f44276df198d1af2ebb2b6b2f38a8a",
+        "gas": "0x7521",
+        "value": "0x0",
+        "input": "0xa6f9dae1000000000000000000000000403873042ca2736be172c863ab64965bac833ebf",
+        "nonce": "0x94",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [
+    {
+      "status": "0x1",
+      "cumulativeGasUsed": "0xc4a69a",
+      "logs": [],
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "type": "0x2",
+      "transactionHash": "0xd38d138ef0f0a062976c560f05a526d8727bd5e1835f10ad3924b74970e0c429",
+      "transactionIndex": "0x83",
+      "blockHash": "0x748dafae89c2ca04431782c2d1c08ab3f9d8782a00bec65af595645df806c360",
+      "blockNumber": "0x87f126",
+      "gasUsed": "0x5640",
+      "effectiveGasPrice": "0x203382",
+      "from": "0xc6edd10e757f88da71de403bb5f8de15538e6c17",
+      "to": "0x0a75a78330f44276df198d1af2ebb2b6b2f38a8a",
+      "contractAddress": null
+    }
+  ],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1754288531,
+  "chain": 11155111,
+  "commit": null
+}

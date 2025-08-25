@@ -1,0 +1,30 @@
+{
+  "transactions": [
+    {
+      "hash": null,
+      "transactionType": "CALL",
+      "contractName": null,
+      "contractAddress": "0xdf1d768507583ff7edecf185069c2fdde8eec4db",
+      "function": "pwn()",
+      "arguments": [],
+      "transaction": {
+        "from": "0x403873042ca2736be172c863ab64965bac833ebf",
+        "to": "0xdf1d768507583ff7edecf185069c2fdde8eec4db",
+        "gas": "0xa85c",
+        "value": "0x0",
+        "input": "0xdd365b8b",
+        "nonce": "0x5",
+        "chainId": "0xaa36a7"
+      },
+      "additionalContracts": [],
+      "isFixedGasLimit": false
+    }
+  ],
+  "receipts": [],
+  "libraries": [],
+  "pending": [],
+  "returns": {},
+  "timestamp": 1754398724,
+  "chain": 11155111,
+  "commit": null
+}
